@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <style name="Theme.PjsApk" parent="android:Theme.Material.NoActionBar">
+    <item name="android:windowBackground">@color/splash_bg</item>
+    <item name="android:colorPrimary">@color/primary</item>
+    <item name="android:statusBarColor">@color/status_bar</item>
+    <item name="android:navigationBarColor">@color/status_bar</item>
+  </style>
+  <style name="Theme.PjsApk.Splash" parent="Theme.PjsApk">
+    <item name="android:windowBackground">@drawable/splash</item>
+  </style>
+</resources>
